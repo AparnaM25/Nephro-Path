@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project datasets and extracted features
+dataset/
+data/
+features/
+test_features/
+*.svs
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.csv
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Generated files
+.gradio/
+__pycache__/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
