@@ -146,19 +146,6 @@ Open the local URL printed by Gradio. Upload a permitted NPY feature file with s
 
 Run basic tests from the repository root with `python -m unittest discover -s tests`.
 
-## Team
-
-- Aparna Rajeev M
-- Arathikrishna M
-- Archana P
-- Sijin NR
-
-Government Engineering College, Sreekrishnapuram
-
-Project guide: Prof. Sasinas Alias Haritha Z A
-
 ## Status and limitations
 
 Academic/research prototype only; not clinically validated or intended for diagnosis. The final preprocessing implementation, original slide/patient separation, exact trained checkpoints, and reproduction of historical experiments are pending confirmation. The repository contains source code and a cleanup audit, not a trained model release. See [CHANGES.md](CHANGES.md).
-
-Please obtain team permission before publishing or assigning a software license; no new license is assigned here.
