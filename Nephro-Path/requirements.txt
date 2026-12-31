@@ -1,0 +1,12 @@
+# Tested compatibility still needs confirmation in the original Colab environment.
+torch>=2.4
+torchvision>=0.19
+numpy
+pandas
+scikit-learn>=1.3
+matplotlib
+seaborn
+h5py
+Pillow
+tqdm
+gradio>=4
